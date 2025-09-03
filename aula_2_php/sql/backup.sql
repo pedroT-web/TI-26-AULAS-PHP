@@ -1,0 +1,1 @@
+alter table tb_cadastro drop column confirmar_senha;

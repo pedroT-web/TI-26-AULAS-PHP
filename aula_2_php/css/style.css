@@ -1,0 +1,143 @@
+.corpo_index{
+    background-color: #dfdfdf;
+}
+
+.fundo {
+    height: 100vh;
+ 
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.titulo {
+    margin-top: 30px;
+    color: #494949;
+}
+
+.container_forms {
+    margin-top: 50px;
+    border-radius: 15px;
+    width: 50%;
+    background-color: white;
+
+    box-shadow: 1px 1px 20px 0px #808080;
+}
+
+.espaco_formulario {
+    display: flex;
+    flex-direction: column;
+
+    padding: 20px;
+}
+
+.espaco_formulario>input {
+    width: 100%;
+
+    border-radius: 7px;
+
+    border: 1px solid black;
+    height: 40px;
+    padding-left: 10px;
+}
+
+.espaco_formulario>label {
+    margin-top: 20px;
+    margin-bottom: 5px;
+}
+
+.container_botao {
+    width: 100%;
+
+    display: flex;
+    justify-content: flex-end;
+}
+
+
+.botao_enviar{
+    margin-top: 30px;
+    border-radius: 7px;
+
+
+    width: 100px;
+
+    border: 1px solid black;
+    background-color: gray;
+    color: white;
+}
+
+
+.container_impressao {
+    display: flex;
+    flex-direction: column;
+
+    height: 50vh !important;
+    width: 40%;
+    align-items: center;
+    justify-content: center;
+
+    gap: 15px;    
+
+    border-radius: 15px;
+}
+
+.espaco_imprecao {
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    background-color: white;
+    box-shadow: 1px 1px 20px 0px #808080;
+
+    border-radius: 10px;
+    height: 100%;
+    width: 100%;
+
+}
+
+.telefone {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+
+
+}
+
+.nomes {
+    display: flex;
+    justify-content: space-around;
+
+    gap: 70px;
+}
+
+.dados {
+    margin-top: 30px;
+
+    gap: 50px;
+
+    display: flex;
+}
+
+
+.fundo_tabela{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+    align-items: center;
+}
+
+.tabela{
+    width: 70% !important;
+    box-shadow: 1px 1px 20px 0px #808080 !important;
+}
+
+.titulo_tabela{
+    margin-bottom: 50px;
+    margin-top: 0;
+}
+
